@@ -1,0 +1,18 @@
+# 비밀값
+.env
+*.pem
+*.key
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+
+# 데이터 (저장소에 올리지 않음)
+data/
+warehouse/
